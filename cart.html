@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Shopping Cart</title>
+  <link rel="stylesheet" href="css/cart.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+  <header class="navbar-wrap">
+    <nav class="navbar">
+
+      <!-- Logo -->
+      <a href="index.html">
+        <div class="logo-box">
+          FlipShop
+        </div>
+      </a>
+      <!-- Search Area -->
+      <div class="search-area">
+        <input type="text" placeholder="Search for products, brands and more">
+        <div class="search-icon">
+          <i class="fa-solid fa-magnifying-glass"></i>
+        </div>
+
+      </div>
+
+      <!-- Right -->
+      <div class="nav-actions">
+        <div class="login-box">
+          <i class="fa-regular fa-user"></i>
+          <span><a href="cart.html"></a>Login</span>
+        </div>
+
+
+        <a href="cart.html">
+          <div class="cart-box">
+            <i class="fa-solid fa-cart-shopping"></i>
+            <span>Cart</span>
+          </div>
+        </a>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Category Menu -->
+  <nav class="category-wrap">
+    <div class="category-menu">
+      <ul class="category-list">
+        <a href="filter.html"><li>Electronics</li></a>
+        <a href="filter.html"><li>Mobiles</li></a>
+        <a href="filter.html"><li>Fashion</li></a>
+        <a href="filter.html"><li>Grocery</li></a>
+        <a href="filter.html"><li>Home</li></a>
+        <a href="filter.html"><li>Appliances</li></a>
+      </ul>
+    </div>
+  </nav>
+<!-- Cart Container -->
+<div class="cart-page">
+
+  <h2 class="cart-title">Shopping Cart (<span id="itemCount">3</span>)</h2>
+
+  <div class="cart-layout">
+
+    <!-- LEFT : Cart Items -->
+    <div class="cart-items">
+
+      <!-- Item -->
+      <div class="cart-item" data-price="89999" data-qty="1">
+        <img src="img/mobile1.jpeg">
+        <div class="item-details">
+          <h3>Samsung Galaxy S23 Ultra 5G (Phantom Black, 12GB RAM, 256GB)</h3>
+          <p class="price">
+            ₹89,999 <span class="old-price">₹124,999</span>
+            <span class="off">28% off</span>
+          </p>
+
+          <div class="item-actions">
+            <div class="qty-box">
+              <button class="minus">−</button>
+              <span class="qty">1</span>
+              <button class="plus">+</button>
+            </div>
+            <button class="remove"><i class="fa-solid fa-trash"></i> Remove</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="cart-item" data-price="7999" data-qty="3">
+        <img src="img/air-fire1.jpeg">
+        <div class="item-details">
+          <h3>Philips Air Fryer HD9252/90 with Rapid Air Technology(1400W, 4.1L)</h3>
+          <p class="price">
+            ₹7,999 <span class="old-price">₹12,995</span>
+            <span class="off">38% off</span>
+          </p>
+
+          <div class="item-actions">
+            <div class="qty-box">
+              <button class="minus">−</button>
+              <span class="qty">2</span>
+              <button class="plus">+</button>
+            </div>
+            <button class="remove"><i class="fa-solid fa-trash"></i> Remove</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="cart-item" data-price="1299" data-qty="1">
+        <img src="img/earphone2.jpeg">
+        <div class="item-details">
+          <h3>boAt Airdopes 131 TWS Earbuds with 60H Playback</h3>
+          <p class="price">
+            ₹1,299 <span class="old-price">₹2,990</span>
+            <span class="off">57% off</span>
+          </p>
+
+          <div class="item-actions">
+            <div class="qty-box">
+              <button class="minus">−</button>
+              <span class="qty">1</span>
+              <button class="plus">+</button>
+            </div>
+            <button class="remove"><i class="fa-solid fa-trash"></i> Remove</button>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- RIGHT : Price Details -->
+    <div class="price-box">
+      <h3>Price Details</h3>
+
+      <div class="row">
+        <span>Price (4 items)</span>
+        <span id="totalPrice">₹153,979</span>
+      </div>
+
+      <div class="row green">
+        <span>Discount</span>
+        <span id="discount">-₹46,683</span>
+      </div>
+
+      <div class="row">
+        <span>Delivery Charges</span>
+        <span class="green">FREE</span>
+      </div>
+
+      <hr>
+
+      <div class="row total">
+        <span>Total Amount</span>
+        <span id="finalAmount">₹107,296</span>
+      </div>
+
+      <p class="save-text">You will save <span id="saveAmt">₹46,683</span> on this order</p>
+
+      <a href="checkout.html"><button class="place-order">Place Order</button>
+        </a>
+    </div>
+
+  </div>
+</div>
+
+
+</body>
+</html>

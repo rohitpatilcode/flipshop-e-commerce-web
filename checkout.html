@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Checkout</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+  <link rel="stylesheet" href="css/checkout.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+  <header class="navbar-wrap">
+    <nav class="navbar">
+
+      <!-- Logo -->
+      <a href="index.html">
+        <div class="logo-box">
+          FlipShop
+        </div>
+      </a>
+      <!-- Search Area -->
+      <div class="search-area">
+        <input type="text" placeholder="Search for products, brands and more">
+        <div class="search-icon">
+          <i class="fa-solid fa-magnifying-glass"></i>
+        </div>
+
+      </div>
+
+      <!-- Right -->
+      <div class="nav-actions">
+        <div class="login-box">
+          <i class="fa-regular fa-user"></i>
+          <span><a href="cart.html"></a>Login</span>
+        </div>
+
+
+        <a href="cart.html">
+          <div class="cart-box">
+            <i class="fa-solid fa-cart-shopping"></i>
+            <span>Cart</span>
+          </div>
+        </a>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Category Menu -->
+  <nav class="category-wrap">
+    <div class="category-menu">
+      <ul class="category-list">
+        <a href="filter.html"><li>Electronics</li></a>
+        <a href="filter.html"><li>Mobiles</li></a>
+        <a href="filter.html"><li>Fashion</li></a>
+        <a href="filter.html"><li>Grocery</li></a>
+        <a href="filter.html"><li>Home</li></a>
+        <a href="filter.html"><li>Appliances</li></a>
+      </ul>
+    </div>
+  </nav>
+
+  <div class="checkout-page">
+
+    <h1 class="page-title">Checkout</h1>
+
+    <div class="checkout-layout">
+
+      <!-- LEFT -->
+      <div class="checkout-left">
+
+        <!-- STEP 1 -->
+        <div class="checkout-card">
+          <div class="step-header">
+            <span class="step-number">1</span>
+            <h2>Select Delivery Address</h2>
+          </div>
+
+          <!-- Address -->
+          <label class="address-card">
+            <input type="radio" name="address">
+
+            <span class="radio"></span>
+
+            <div class="address-info">
+              <h4>Home
+                <i class="fa-regular fa-circle-check selected-icon"></i>
+              </h4>
+              
+              <p>123, MG Road, Bangalore - 560001</p>
+              <p>+91 9876543210</p>
+            </div>
+          </label>
+
+
+          <!-- Selected Address -->
+          <label class="address-card">
+            <input type="radio" name="address" checked>
+
+            <span class="radio"></span>
+
+            <div class="address-info">
+              <h4>Office 
+                <i class="fa-regular fa-circle-check selected-icon"></i>
+              </h4>
+              <p>456, Indiranagar, Bangalore - 560038</p>
+              <p>+91 9876543211</p>
+            </div>
+          </label>
+
+
+          <!-- Add new -->
+          <div class="add-address">
+            + Add New Address
+          </div>
+        </div>
+
+        <!-- STEP 2 -->
+        <!-- PAYMENT OPTIONS -->
+        <div class="payment-options">
+          <div class="step-header">
+            <span class="step-number">2</span>
+            <h2>Payments Options</h2>
+          </div>
+          <!-- UPI -->
+          <label class="payment-card">
+            <input type="radio" name="payment" checked>
+
+            <span class="radio"></span>
+
+            <i class="payment-icon fa-regular fa-mobile"></i>
+            <div class="payment-info">
+              <!-- <div class="payment-title"> -->
+                <h4>UPI</h4>
+              <!-- </div> -->
+              <p>Pay via Google Pay, PhonePe, Paytm</p>
+            </div>
+          </label>
+
+          <!-- CARD -->
+          <label class="payment-card">
+            <input type="radio" name="payment">
+
+            <span class="radio"></span>
+
+            <i class="payment-icon fa-regular fa-credit-card"></i>
+            <div class="payment-info">
+              <!-- <div class="payment-title"> -->
+                <h4>Credit / Debit Card</h4>
+              <!-- </div> -->
+              <p>Visa, Mastercard, Rupay & more</p>
+            </div>
+          </label>
+
+          <!-- NET BANKING -->
+          <label class="payment-card">
+            <input type="radio" name="payment">
+
+            <span class="radio"></span>
+
+            <i class="payment-icon fa-regular fa-building"></i>
+            <div class="payment-info">
+              <!-- <div class="payment-title"> -->
+                <h4>Net Banking</h4>
+              <!-- </div> -->
+              <p>All major banks supported</p>
+            </div>
+          </label>
+
+          <!-- COD -->
+          <label class="payment-card">
+            <input type="radio" name="payment">
+
+            <span class="radio"></span>
+
+            <i class="payment-icon fa-regular fa-money-bill-1"></i>
+            <div class="payment-info">
+              <!-- <div class="payment-title"> -->
+                <h4>Cash on Delivery</h4>
+              <!-- </div> -->
+              <p>Pay when you receive</p>
+            </div>
+          </label>
+
+        </div>
+
+
+      </div>
+
+      <!-- RIGHT -->
+      <div class="checkout-right">
+        <div class="summary-card">
+          <h3>Order Summary</h3>
+
+          <div class="summary-row">
+            <span>Samsung Galaxy S23 Ultra<br><small>Qty: 1</small></span>
+            <strong>₹89,999</strong>
+          </div>
+
+          <div class="summary-row">
+            <span>Philips Air Fryer<br><small>Qty: 2</small></span>
+            <strong>₹15,998</strong>
+          </div>
+
+          <hr>
+
+          <div class="summary-row">
+            <span>Subtotal</span>
+            <span>₹105,997</span>
+          </div>
+
+          <div class="summary-row green">
+            <span>Discount</span>
+            <span>-₹15,000</span>
+          </div>
+
+          <div class="summary-row green">
+            <span>Delivery</span>
+            <span>FREE</span>
+          </div>
+
+          <hr>
+
+          <div class="summary-total">
+            <span>Total</span>
+            <strong>₹90,997</strong>
+          </div>
+
+          <button class="pay-btn">
+            Confirm & Pay ₹90,997
+          </button>
+
+          <p class="secure-text">
+            <i class="fas fa-location-dot"></i>
+            Safe and Secure Payments</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+</body>
+
+</html>

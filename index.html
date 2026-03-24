@@ -1,0 +1,731 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FlipShop</title>
+  <link rel="stylesheet" href="css/style.css">
+  <!-- <link rel="stylesheet" href="cart.html"> -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+</head>
+
+<body>
+
+  <header class="navbar-wrap">
+    <nav class="navbar">
+
+      <!-- Logo -->
+      <a href="index.html">
+        <div class="logo-box">
+          FlipShop
+        </div>
+      </a>
+      <!-- Search Area -->
+      <div class="search-area">
+        <input type="text" placeholder="Search for products, brands and more">
+        <div class="search-icon">
+          <i class="fa-solid fa-magnifying-glass"></i>
+        </div>
+
+      </div>
+
+      <!-- Right -->
+      <div class="nav-actions">
+        <div class="login-box">
+          <i class="fa-regular fa-user"></i>
+          <span><a href="cart.html"></a>Login</span>
+        </div>
+
+
+        <a href="cart.html">
+          <div class="cart-box">
+            <i class="fa-solid fa-cart-shopping"></i>
+            <span>Cart</span>
+          </div>
+        </a>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Category Menu -->
+  <nav class="category-wrap">
+    <div class="category-menu">
+      <ul class="category-list">
+        <a href="filter.html"><li>Electronics</li></a>
+        <a href="filter.html"><li>Mobiles</li></a>
+        <a href="filter.html"><li>Fashion</li></a>
+        <a href="filter.html"><li>Grocery</li></a>
+        <a href="filter.html"><li>Home</li></a>
+        <a href="filter.html"><li>Appliances</li></a>
+      </ul>
+    
+    </div>
+  </nav>
+  
+
+
+  <!-- ====home slider==== -->
+  <!-- Hero Slider -->
+  <!-- ==== Home Slider ==== -->
+  <!-- RADIO CONTROLS -->
+<input type="radio" name="slider" id="s1" checked>
+<input type="radio" name="slider" id="s2">
+<input type="radio" name="slider" id="s3">
+
+<section class="hero-slider slider-container">
+
+  <div class="slides-wrapper">
+
+    <div class="slide s1">
+      <div class="slide-content">
+        <h2 class="slide-title">New Arrivals in Electronics</h2>
+        <a href="#" class="shop-btn">Shop Now</a>
+      </div>
+    </div>
+
+    <div class="slide s2">
+      <div class="slide-content">
+        <h2 class="slide-title">Fashion Collection 2024</h2>
+        <a href="#" class="shop-btn">Shop Now</a>
+      </div>
+    </div>
+
+    <div class="slide s3">
+      <div class="slide-content">
+        <h2 class="slide-title">Mega Sale - Up to 70% Off</h2>
+        <a href="#" class="shop-btn">Shop Now</a>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- ARROWS -->
+  <div class="arrows">
+    <label for="s3" class="prev arrow-1">&#10094;</label>
+    <label for="s2" class="next arrow-1">&#10095;</label>
+
+    <label for="s1" class="prev arrow-2">&#10094;</label>
+    <label for="s3" class="next arrow-2">&#10095;</label>
+
+    <label for="s2" class="prev arrow-3">&#10094;</label>
+    <label for="s1" class="next arrow-3">&#10095;</label>
+  </div>
+
+  <!-- DOTS -->
+  <div class="dots">
+    <label for="s1" class="dot dot-1"></label>
+    <label for="s2" class="dot dot-2"></label>
+    <label for="s3" class="dot dot-3"></label>
+  </div>
+
+</section>
+
+  <!-- ===== Best Deals Section ===== -->
+  <section class="best-deals">
+
+    <h2 class="section-title">Best Deals</h2>
+
+    <div class="product-grid">
+
+      <!-- Product Card 1 -->
+      <a href="mobile.html">
+        <div class="product-card">
+          <!-- IMAGE WRAPPER -->
+          <div class="product-img">
+            <img src="img/mobile1.jpeg" alt="Product 1">
+            <span class="discount-badge">28% OFF</span>
+          </div>
+
+          <div class="product-info">
+            <h3>Samsung Galuxy S23 Ultra 5G</h3>
+            <h3>(Phantom Black, 12GB RAM, 256GB)</h3>
+
+            <!-- Ratings -->
+            <div class="product-rating">
+              <span class="stars">
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-regular fa-star"></i>
+              </span>
+              <span class="rating-text">4.5</span>
+              <span class="review-count">(12,453)</span>
+            </div>
+
+            <p class="price">₹89,999
+              <span class="old-price">₹124,999</span>
+            </p>
+
+            <button class="cart-btn">
+              <i class="fa-solid fa-cart-shopping"></i>
+              Add to Cart
+            </button>
+          </div>
+
+        </div>
+      </a>
+
+      <!-- Product Card 2 -->
+      <a href="tv.html">
+        <div class="product-card">
+          <div class="product-img">
+            <img src="img/tv2.jpeg" alt="Product 2">
+            <span class="discount-badge">35% OFF</span>
+          </div>
+          <div class="product-info">
+            <h3>Sony Bravia 55 inch 4k Ultra HD</h3>
+            <h3>Smart LED TV</h3>
+
+            <!-- Ratings -->
+            <div class="product-rating">
+              <span class="stars">
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-regular fa-star"></i>
+              </span>
+              <span class="rating-text">4.3</span>
+              <span class="review-count">(8,234)</span>
+            </div>
+
+            <p class="price">₹54,990
+              <span class="old-price">₹84,999</span>
+            </p>
+
+            <button class="cart-btn">
+              <i class="fa-solid fa-cart-shopping"></i>
+              Add to Cart
+            </button>
+          </div>
+        </div>
+      </a>
+
+      <!-- Product Card 3 -->
+      <a href="mac.html">
+        <div class="product-card">
+          <div class="product-img">
+            <img src="img/apple-m2-3.jpeg" alt="Product 3">
+            <span class="discount-badge">17% OFF</span>
+          </div>
+
+          <div class="product-info">
+            <h3>Apple Macbook Air M2 Chip (13-inch, 8GB RAM, 256GB SSD)</h3>
+
+
+            <!-- Ratings -->
+            <div class="product-rating">
+              <span class="stars">
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-regular fa-star"></i>
+              </span>
+              <span class="rating-text">4.7</span>
+              <span class="review-count">(5,621)</span>
+            </div>
+
+            <p class="price">₹99,900
+              <span class="old-price">₹119,900</span>
+            </p>
+
+            <button class="cart-btn">
+              <i class="fa-solid fa-cart-shopping"></i>
+              Add to Cart
+            </button>
+          </div>
+        </div>
+      </a>
+      <!-- Product Card 4 -->
+      <a href="shoes.html">
+        <div class="product-card">
+          <div class="product-img">
+            <img src="img/shoose4.jpeg" alt="Product 4">
+            <span class="discount-badge">31% OFF</span>
+          </div>
+
+          <div class="product-info">
+            <h3>Nike Air Mac 270 Running Shoes - Men</h3>
+
+
+            <!-- Ratings -->
+            <div class="product-rating">
+              <span class="stars">
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-regular fa-star"></i>
+              </span>
+              <span class="rating-text">4.4</span>
+              <span class="review-count">(3,421)</span>
+            </div>
+
+            <p class="price">₹8,995
+              <span class="old-price">₹12,995</span>
+            </p>
+
+            <button class="cart-btn">
+              <i class="fa-solid fa-cart-shopping"></i>
+              Add to Cart
+            </button>
+          </div>
+        </div>
+      </a>
+
+    </div>
+  </section>
+
+  <!-- ===== tof Offer Section ===== -->
+  <section class="best-deals">
+
+    <h2 class="section-title">Top Offers</h2>
+
+    <div class="product-grid">
+
+      <!-- Product Card 1 -->
+      <a href="air-frier.html">
+        <div class="product-card">
+          <!-- IMAGE WRAPPER -->
+          <div class="product-img">
+            <img src="img/air-fire1.jpeg" alt="Product 1">
+            <span class="discount-badge">38% OFF</span>
+          </div>
+
+          <div class="product-info">
+            <h3>Philips Air Fryer HD9252/90 with Rapid Air Technology(1400W, 4.1L)</h3>
+
+            <!-- Ratings -->
+            <div class="product-rating">
+              <span class="stars">
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-regular fa-star"></i>
+              </span>
+              <span class="rating-text">4.6</span>
+              <span class="review-count">(15,234)</span>
+            </div>
+
+            <p class="price">₹7,999
+              <span class="old-price">₹12,995</span>
+            </p>
+
+            <button class="cart-btn">
+              <i class="fa-solid fa-cart-shopping"></i>
+              Add to Cart
+            </button>
+          </div>
+
+        </div>
+      </a>
+
+      <!-- Product Card 2 -->
+      <a href="boat.html">
+        <div class="product-card">
+          <div class="product-img">
+            <img src="img/earphone2.jpeg" alt="Product 2">
+            <span class="discount-badge">57% OFF</span>
+          </div>
+          <div class="product-info">
+            <h3>boAt Airdopes 131 TWS Earbuds with 60H Playback</h3>
+
+            <!-- Ratings -->
+            <div class="product-rating">
+              <span class="stars">
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-regular fa-star"></i>
+              </span>
+              <span class="rating-text">4.2</span>
+              <span class="review-count">(28,421)</span>
+            </div>
+
+            <p class="price">₹1,299
+              <span class="old-price">₹2,990</span>
+            </p>
+
+            <button class="cart-btn">
+              <i class="fa-solid fa-cart-shopping"></i>
+              Add to Cart
+            </button>
+          </div>
+        </div>
+      </a>
+
+      <!-- Product Card 3 -->
+      <a href="jeans.html">
+        <div class="product-card">
+          <div class="product-img">
+            <img src="img/jeans.webp" alt="jeans">
+            <span class="discount-badge">45% OFF</span>
+          </div>
+
+          <div class="product-info jeans1">
+            <h3>Levi's Men's Regular Fit Jeans</h3>
+
+
+            <!-- Ratings -->
+            <div class="product-rating">
+              <span class="stars">
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-regular fa-star"></i>
+              </span>
+              <span class="rating-text">4.3</span>
+              <span class="review-count">(64,21)</span>
+            </div>
+
+            <p class="price">₹1,799
+              <span class="old-price">₹3,299</span>
+            </p>
+
+            <button class="cart-btn">
+              <i class="fa-solid fa-cart-shopping"></i>
+              Add to Cart
+            </button>
+          </div>
+        </div>
+      </a>
+      <!-- Product Card 4 -->
+      <a href="ref.html">
+        <div class="product-card">
+          <div class="product-img">
+            <img src="img/refri4.jpeg" alt="Product 4">
+            <span class="discount-badge">27% OFF</span>
+          </div>
+
+          <div class="product-info">
+            <h3>LG 260L 3 Star Frost Free Double Door Refrigerator</h3>
+
+
+            <!-- Ratings -->
+            <div class="product-rating">
+              <span class="stars">
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-regular fa-star"></i>
+              </span>
+              <span class="rating-text">4.4</span>
+              <span class="review-count">(4,521)</span>
+            </div>
+
+            <p class="price">₹21,990
+              <span class="old-price">₹29,990</span>
+            </p>
+
+            <button class="cart-btn">
+              <i class="fa-solid fa-cart-shopping"></i>
+              Add to Cart
+            </button>
+          </div>
+        </div>
+      </a>
+
+    </div>
+  </section>
+
+  <!-- ===== Deals Wrapper Section ===== -->
+  <section class="best-deals">
+
+    <!-- ===== Best Deals ===== -->
+    <h2 class="section-title">Recommended For You</h2>
+
+    <div class="product-grid">
+      <!-- Best Deals Product Cards (जसे आहेत तसे) -->
+      <!-- Product Card 1 -->
+      <a href="mobile.html">
+        <div class="product-card">
+          <div class="product-img">
+            <img src="img/mobile1.jpeg" alt="Product 1">
+            <span class="discount-badge">28% OFF</span>
+          </div>
+
+          <div class="product-info">
+            <h3>Samsung Galuxy S23 Ultra 5G</h3>
+            <h3>(Phantom Black, 12GB RAM, 256GB)</h3>
+
+            <div class="product-rating">
+              <span class="stars"></span>
+              <span class="rating-text">4.5</span>
+              <span class="review-count">(12,453)</span>
+            </div>
+
+            <p class="price">₹89,999 <span class="old-price">₹124,999</span></p>
+
+            <button class="cart-btn">
+              <i class="fa-solid fa-cart-shopping"></i>
+              Add to Cart
+            </button>
+          </div>
+        </div>
+      </a>
+
+      <!-- Product Card 2 -->
+      <a href="tv.html">
+        <div class="product-card">
+          <div class="product-img">
+            <img src="img/tv2.jpeg" alt="Product 2">
+            <span class="discount-badge">35% OFF</span>
+          </div>
+          <div class="product-info">
+            <h3>Sony Bravia 55 inch 4k Ultra HD</h3>
+            <h3>Smart LED TV</h3>
+
+            <!-- Ratings -->
+            <div class="product-rating">
+              <span class="stars">
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-regular fa-star"></i>
+              </span>
+              <span class="rating-text">4.3</span>
+              <span class="review-count">(8,234)</span>
+            </div>
+
+            <p class="price">₹54,990
+              <span class="old-price">₹84,999</span>
+            </p>
+
+            <button class="cart-btn">
+              <i class="fa-solid fa-cart-shopping"></i>
+              Add to Cart
+            </button>
+          </div>
+        </div>
+      </a>
+
+      <!-- Product Card 3 -->
+      <a href="mac.html">
+        <div class="product-card">
+          <div class="product-img">
+            <img src="img/apple-m2-3.jpeg" alt="Product 3">
+            <span class="discount-badge">17% OFF</span>
+          </div>
+
+          <div class="product-info">
+            <h3>Apple Macbook Air M2 Chip (13-inch, 8GB RAM, 256GB SSD)</h3>
+
+
+            <!-- Ratings -->
+            <div class="product-rating">
+              <span class="stars">
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-regular fa-star"></i>
+              </span>
+              <span class="rating-text">4.7</span>
+              <span class="review-count">(5,621)</span>
+            </div>
+
+            <p class="price">₹99,900
+              <span class="old-price">₹119,900</span>
+            </p>
+
+            <button class="cart-btn">
+              <i class="fa-solid fa-cart-shopping"></i>
+              Add to Cart
+            </button>
+          </div>
+        </div>
+      </a>
+      <!-- Product Card 4 -->
+      <div class="product-card">
+        <div class="product-img">
+          <img src="img/shoose4.jpeg" alt="Product 4">
+          <span class="discount-badge">31% OFF</span>
+        </div>
+
+        <div class="product-info">
+          <h3>Nike Air Mac 270 Running Shoes - Men</h3>
+
+
+          <!-- Ratings -->
+          <div class="product-rating">
+            <span class="stars">
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-regular fa-star"></i>
+            </span>
+            <span class="rating-text">4.4</span>
+            <span class="review-count">(3,421)</span>
+          </div>
+
+          <p class="price">₹8,995
+            <span class="old-price">₹12,995</span>
+          </p>
+
+          <button class="cart-btn">
+            <i class="fa-solid fa-cart-shopping"></i>
+            Add to Cart
+          </button>
+        </div>
+      </div>
+
+
+    </div>
+
+    <!-- ===== Top Offers ===== -->
+    <!-- <h2 class="section-title" style="margin-top:40px;">Top Offers</h2> -->
+    <br>
+    <div class="product-grid">
+      <!-- Top Offers Product Cards  -->
+      <a href="air-frier.html">
+        <div class="product-card">
+          <div class="product-img">
+            <img src="img/air-fire1.jpeg" alt="Product 1">
+            <span class="discount-badge">38% OFF</span>
+          </div>
+
+          <div class="product-info">
+            <h3>Philips Air Fryer HD9252/90 with Rapid Air Technology</h3>
+
+            <div class="product-rating">
+              <span class="stars"></span>
+              <span class="rating-text">4.6</span>
+              <span class="review-count">(15,234)</span>
+            </div>
+
+            <p class="price">₹7,999 <span class="old-price">₹12,995</span></p>
+
+            <button class="cart-btn">
+              <i class="fa-solid fa-cart-shopping"></i>
+              Add to Cart
+            </button>
+          </div>
+        </div>
+      </a>
+
+
+      <!-- Product Card 2 -->
+      <a href="boat.html">
+        <div class="product-card">
+          <div class="product-img">
+            <img src="img/earphone2.jpeg" alt="Product 2">
+            <span class="discount-badge">57% OFF</span>
+          </div>
+          <div class="product-info">
+            <h3>boAt Airdopes 131 TWS Earbuds with 60H Playback</h3>
+
+            <!-- Ratings -->
+            <div class="product-rating">
+              <span class="stars">
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-regular fa-star"></i>
+              </span>
+              <span class="rating-text">4.2</span>
+              <span class="review-count">(28,421)</span>
+            </div>
+
+            <p class="price">₹1,299
+              <span class="old-price">₹2,990</span>
+            </p>
+
+            <button class="cart-btn">
+              <i class="fa-solid fa-cart-shopping"></i>
+              Add to Cart
+            </button>
+          </div>
+        </div>
+      </a>
+      <!-- Product Card 3 -->
+      <a href="jeans.html">
+        <div class="product-card">
+          <div class="product-img">
+            <img src="img/jeans.webp" alt="jeans">
+            <span class="discount-badge">45% OFF</span>
+          </div>
+
+          <div class="product-info jeans1">
+            <h3>Levi's Men's Regular Fit Jeans</h3>
+
+
+            <!-- Ratings -->
+            <div class="product-rating">
+              <span class="stars">
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-regular fa-star"></i>
+              </span>
+              <span class="rating-text">4.3</span>
+              <span class="review-count">(64,21)</span>
+            </div>
+
+            <p class="price">₹1,799
+              <span class="old-price">₹3,299</span>
+            </p>
+
+            <button class="cart-btn">
+              <i class="fa-solid fa-cart-shopping"></i>
+              Add to Cart
+            </button>
+          </div>
+        </div>
+      </a>
+      <!-- Product Card 4 -->
+      <a href="ref.html"><div class="product-card">
+        <div class="product-img">
+          <img src="img/refri4.jpeg" alt="Product 4">
+          <span class="discount-badge">27% OFF</span>
+        </div>
+
+        <div class="product-info">
+          <h3>LG 260L 3 Star Frost Free Double Door Refrigerator</h3>
+
+
+          <!-- Ratings -->
+          <div class="product-rating">
+            <span class="stars">
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-regular fa-star"></i>
+            </span>
+            <span class="rating-text">4.4</span>
+            <span class="review-count">(4,521)</span>
+          </div>
+
+          <p class="price">₹21,990
+            <span class="old-price">₹29,990</span>
+          </p>
+
+          <button class="cart-btn">
+            <i class="fa-solid fa-cart-shopping"></i>
+            Add to Cart
+          </button>
+        </div>
+      </div>
+      </a>
+
+    </div>
+
+  </section>
+
+
+</body>
+
+</html>
